@@ -1,5 +1,14 @@
 export const certificates = [
   {
+    name: 'Responsive Web Design',
+    image: 'images/certificates/freeCodeCamp_webDesign.png',
+    description: 'Mastered responsive layouts, CSS Flexbox, Grid, and accessible HTML5 design.',
+    org: 'freeCodeCamp <i class="fa-brands fa-free-code-camp"></i>',
+    date: '2026 November 25',
+    languages: ['HTML', 'CSS'],
+    link: 'https://freecodecamp.org/certification/savindu_n_j/responsive-web-design'
+  },
+  {
     name: 'Programming with Python',
     image: 'images/certificates/python-workshop.jpg',
     description: 'Certificate of Participation for the Free Two-Day Python Programming Workshop',
