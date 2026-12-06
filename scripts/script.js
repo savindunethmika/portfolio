@@ -1,7 +1,8 @@
 import { setupMobileMenu } from './modules/header.js';
 import { setupIntroScreen } from './modules/intro.js';
 import { setupProfileFlip } from './modules/profileFlip.js';
-import { setupMobileCarousels } from './modules/mobileCarousels.js';
+import { setupMascot } from './modules/mascot.js';
+import { setupCarousels } from './modules/carousels.js';
 import { setupScrollReveal } from './modules/scrollReveal.js';
 import { setupBackToTop } from './modules/backToTop.js';
 import { setupContactForm } from './modules/contactForm.js';
@@ -14,6 +15,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 setupMobileMenu();
 setupIntroScreen();
 setupProfileFlip();
+setupMascot();
 setupBackToTop();
 setupContactForm();
 
@@ -21,5 +23,5 @@ setupContactForm();
 renderSkills();
 renderCertificates();
 renderProjects();
-setupMobileCarousels();
+setupCarousels();
 setupScrollReveal();

@@ -151,10 +151,50 @@ header::before {
     backdrop-filter: blur(10px);
   }
 
+  /* ---------- Staggered links ----------
+     Links start hidden (and slightly to the right). Once the panel has
+     slid in, each link fades in one after another, top to bottom.
+     When the menu closes there is no delay, so they vanish with the panel. */
+
+  .nav-links li {
+    opacity: 0;
+    transform: translateX(25px);
+    transition:
+      opacity 0.35s ease,
+      transform 0.35s ease;
+  }
+
+  .nav-links.active li {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  /* 0.3s = wait for the panel, then +0.08s per link. Supports up to 8 links;
+     add another rule below if you ever add more nav items. */
+  .nav-links.active li:nth-child(1) { transition-delay: 0.30s; }
+  .nav-links.active li:nth-child(2) { transition-delay: 0.38s; }
+  .nav-links.active li:nth-child(3) { transition-delay: 0.46s; }
+  .nav-links.active li:nth-child(4) { transition-delay: 0.54s; }
+  .nav-links.active li:nth-child(5) { transition-delay: 0.62s; }
+  .nav-links.active li:nth-child(6) { transition-delay: 0.70s; }
+  .nav-links.active li:nth-child(7) { transition-delay: 0.78s; }
+  .nav-links.active li:nth-child(8) { transition-delay: 0.86s; }
+
   .menu-btn {
     display: block;
     z-index: 1001;
     cursor: pointer;
     transition: 0.3s;
+  }
+}
+
+@media (max-width: 800px) and (prefers-reduced-motion: reduce) {
+  .nav-links li {
+    transform: none;
+    transition: none;
+  }
+
+  .nav-links.active li {
+    transition-delay: 0s;
   }
 }
