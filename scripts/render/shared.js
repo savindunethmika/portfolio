@@ -5,12 +5,21 @@ export function techTags(labels) {
 
 /** An external link styled as a primary button. */
 export function linkButton({ href, icon, label }) {
-  return `
-    <a href="${href}" target="_blank" rel="noopener noreferrer" class="btn primary-btn">
-      <i class="${icon}"></i>
-      ${label}
-    </a>
-  `;
+  if (href == 'page-does-not-exist') {
+    return `
+      <a href="${href}" rel="noopener noreferrer" class="btn primary-btn">
+        <i class="${icon}"></i>
+        ${label}
+      </a>
+    `;
+  } else {
+    return `
+      <a href="${href}" target="_blank" rel="noopener noreferrer" class="btn primary-btn">
+        <i class="${icon}"></i>
+        ${label}
+      </a>
+    `;
+  }
 }
 
 /**
