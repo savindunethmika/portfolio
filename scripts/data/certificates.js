@@ -1,7 +1,16 @@
 export const certificates = [
   {
+    name: 'Python V9',
+    image: 'images/certificates/www.freecodecamp.org_certification_savindu_n_j_python-v9.png',
+    description: 'Built Python fundamentals covering data structures, OOP, recursion, and core algorithms.',
+    org: 'freeCodeCamp <i class="fa-brands fa-free-code-camp"></i>',
+    date: '2026 December 22',
+    languages: ['Python'],
+    link: 'https://www.freecodecamp.org/certification/savindu_n_j/python-v9'
+  },
+  {
     name: 'Responsive Web Design',
-    image: 'images/certificates/freeCodeCamp_webDesign.png',
+    image: 'images/certificates/www.freecodecamp.org_certification_savindu_n_j_responsive-web-design-v9.png',
     description: 'Demonstrated knowledge of HTML, CSS, responsive layouts, accessibility, and modern web design principles.',
     org: 'freeCodeCamp <i class="fa-brands fa-free-code-camp"></i>',
     date: '2026 December 05',
@@ -10,7 +19,7 @@ export const certificates = [
   },
   {
     name: 'Legacy Responsive Web Design V8',
-    image: 'images/certificates/freeCodeCamp_Legacy_webDesign.png',
+    image: 'images/certificates/www.freecodecamp.org_certification_savindu_n_j_responsive-web-design.png',
     description: 'Mastered responsive layouts, CSS Flexbox, Grid, and accessible HTML5 design.',
     org: 'freeCodeCamp <i class="fa-brands fa-free-code-camp"></i>',
     date: '2026 November 25',
